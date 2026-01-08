@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+
+# RAG / Generated data
+backend/data/
+backend/*.index
+backend/*.json
+cookies.txt
